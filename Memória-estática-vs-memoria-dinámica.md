@@ -5,10 +5,14 @@ La memoria dinámica puede afectar el rendimiento. Puesto que con la memoria est
 
 **En resumen:**
 
-**Memória Estática - Características**                                       
--Tiene una duración fija, y se libera automáticamente.              
+**Memória Estática - Características:**     
+                                  
+-Tiene una duración fija, y se libera automáticamente.  
+           
 -Se aloja en el stack del proceso  
--Deventaja: El tamaño esta predeterminado      
+
+-Deventaja: El tamaño esta predeterminado     
+ 
 -Ventaja: Más eficiente                                          
 
 
