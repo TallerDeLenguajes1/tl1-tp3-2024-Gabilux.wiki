@@ -1,1 +1,1 @@
-Welcome to the tl1-tp3-2024-Gabilux wiki!
+TP3-Puntos 6 y 7
