@@ -13,15 +13,10 @@ La memoria dinámica puede afectar el rendimiento. Puesto que con la memoria est
 
 
 **Memória Dinámica - Características:**
-
 -Debe declararse de manera explicitra y continúa existiendo hasta ser liberada por el programador(en C, para la reserva y liberación utilizamos con las funciones  malloc y free, respectivamente).
-
 -Debe declararse de manera explicitra y continúa existiendo hasta ser liberada por el programador(en C, para la reserva y liberación utilizamos con las funciones malloc y free, respectivamente).
-
 -Se aloja en el heap del proceso.
-
 -Ventaja:el tamaño de la memoria dinámica puede variar durante la ejecución del programa.
-
 -Desventaja: Menos eficiente 
 
 
