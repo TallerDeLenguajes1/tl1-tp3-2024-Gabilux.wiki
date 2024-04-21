@@ -1,1 +1,3 @@
 El término wiki (palabra que proviene del [hawaiano] wiki, 'rápido') alude al nombre que recibe una comunidad virtual, cuyas páginasson editadas directamente desde el navegador, donde los mismos usuarios crean, modifican, corrigen o eliminan contenidos que, habitualmente, son compartidos por cualquier otro usuario.
+
+[Github wiki](https://docs.github.com/es/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
